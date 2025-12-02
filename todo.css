@@ -1,0 +1,32 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+
+    background-image: url(https://preview.colorlib.com/theme/travello/images/home_slider.jpg);
+}
+
+.container {
+    margin: 100px;
+    text-align: center;
+    height: 60%;
+
+    .input {
+        margin: 30px;
+        width: 20%;
+        padding: 20px;
+        border-radius: 15px;
+        border: none;
+    }
+
+    .btn {
+        border: none;
+        background-color: red;
+        color: white;
+        width: 10%;
+        padding: 10px;
+        border-radius: 15px;
+    }
+}
